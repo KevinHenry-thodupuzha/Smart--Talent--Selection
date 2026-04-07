@@ -1,0 +1,163 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+}
+
+/* Center container (login/signup only) */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Card */
+.card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+  width: 400px;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Dashboard bigger card */
+.dashboard {
+  width: 650px;
+}
+
+/* Inputs */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus, textarea:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 5px rgba(102,126,234,0.5);
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Links */
+.link {
+  color: #667eea;
+  cursor: pointer;
+  margin-top: 10px;
+  display: inline-block;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* Result cards */
+.result-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 10px;
+  text-align: left;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.result-card:hover {
+  transform: scale(1.02);
+}
+
+/* Score */
+.score {
+  color: #764ba2;
+  font-weight: bold;
+}
+
+/* 🔥 FIXED NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.85);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;   /* reduced padding */
+  z-index: 1000;
+  backdrop-filter: blur(8px);
+  box-sizing: border-box; /* prevents overflow */
+}
+
+.logo {
+  margin: 0;
+  font-size: 20px;
+}
+
+/* 🔥 FIXED NAV LINKS */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;   /* replaces margin-left */
+}
+
+/* Remove margin-left issue */
+.nav-links span {
+  cursor: pointer;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: 0.2s;
+}
+
+.nav-links span:hover {
+  color: #667eea;
+}
+
+/* Highlight logout */
+.logout {
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+/* Page wrapper */
+.page {
+  margin-top: 80px;
+}
+
+/* Page content */
+.page-content {
+  padding-top: 40px;
+  display: flex;
+  justify-content: center;
+}
